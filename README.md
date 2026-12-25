@@ -1,5 +1,8 @@
 <div align="center">
-  <img src="./banner-minimalista.jpeg" width="100%" alt="Banner Thiago Souza - Front-end Developer" />
+  <img src="./banner-setup.jpg" width="100%" style="border-radius: 12px;" alt="Setup de desenvolvedor à noite" />
+  <br /><br />
+  <h2>Olá, eu sou o Thiago Souza 👋</h2>
+  <p>Desenvolvedor Front-end • React, TypeScript & Tailwind CSS</p>
 </div>
 
 <div align="center">
