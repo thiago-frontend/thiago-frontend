@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner-minimalista.jpg" width="100%" alt="Banner Thiago Souza - Front-end Developer" />
+  <img src="./banner-minimalista.jpeg" width="100%" alt="Banner Thiago Souza - Front-end Developer" />
 </div>
 
 <div align="center">
