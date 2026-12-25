@@ -14,7 +14,7 @@
 - 🔭 Atualmente desenvolvendo projetos práticos em **React, TypeScript, Vite e Tailwind CSS**
 - 🌱 Aprimorando conhecimentos em **Node.js, Express, MySQL e PostgreSQL**
 - 🎯 Em busca de oportunidades como **Desenvolvedor Front-end Júnior / Estágio** ou projetos freelance
-- 📍 Boquira, Bahia — Brasil
+
 
 ---
 
