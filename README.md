@@ -1,8 +1,5 @@
 <div align="center">
-  <img src="./banner-setup.jpg" width="100%" style="border-radius: 12px;" alt="Setup de desenvolvedor à noite" />
-  <br /><br />
-  <h2>Olá, eu sou o Thiago Souza 👋</h2>
-  <p>Desenvolvedor Front-end • React, TypeScript & Tailwind CSS</p>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f1115,50:1e293b,100:38bdf8&height=180&section=header&text=Thiago%20Souza&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Front-end%20%7C%20React%20%E2%80%A2%20TypeScript%20%E2%80%A2%20Tailwind&descAlignY=60&descSize=18" alt="Banner Thiago Souza" />
 </div>
 
 <div align="center">
