@@ -40,8 +40,19 @@
 ### 📊 Estatísticas no GitHub
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=thiago-frontend&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f1115" alt="GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thiago-frontend&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f1115" alt="Top Langs" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=thiago-frontend&theme=transparent" alt="Profile Details" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=thiago-frontend&theme=tokyonight&hide_border=true&background=0f1115&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=thiago-frontend&bg_color=0f1115&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=true" alt="Gráfico de Atividades" />
 </div>
 
 ---
